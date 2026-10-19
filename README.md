@@ -34,7 +34,7 @@ My projects have taken me from a **commercial management system** to a **documen
 
 <a href="https://github.com/Gluphony/mi_primera_ia"><img src="./assets/ia.svg" alt="My First AI — university assistant with document retrieval" width="100%" /></a>
 
-**My First AI** is a virtual assistant for the University of Managua. It connects a **TypeScript** interface to a **FastAPI** backend, retrieves information from documents to answer questions, and includes registration, conversations, and usage reports.
+**My First AI** is an academic assistant for the University of Managua, built with **React, TypeScript, and FastAPI**. It uses **Ollama** and **Chroma** to retrieve information from university documents and keeps answers focused on UdeM and study topics. The project also includes user registration, conversations, and usage reports.
 
 <a href="https://github.com/Gluphony1/lol"><img src="./assets/luma.svg" alt="Luma Music — collaborative music web app" width="100%" /></a>
 
